@@ -1,0 +1,6 @@
+beautifulsoup4
+edge-tts
+numpy
+Pillow
+kaggle
+pytest

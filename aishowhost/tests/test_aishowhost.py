@@ -134,3 +134,26 @@ def test_user_comes_from_kaggle_config(monkeypatch):
     monkeypatch.setattr(run, "kaggle", lambda *a: "- username: None\n")
     with pytest.raises(SystemExit):
         run.current_user()
+
+
+def test_lead_keeps_model_on_every_line(tmp_path):
+    from aishowhost import lead
+
+    Image.new("RGB", (200, 300), "red").save(tmp_path / "p.png")
+    job = {"product_no": "OS-00", "product_name": "시험", "accent": "#000000", "bg": "#FFFFFF"}
+    line = {"role": "feature", "text": "시험입니다.", "image": "p.png", "fit": "contain"}
+    timeline = [{**line, "view": v, "start": i * 0.1, "end": i * 0.1 + 0.1} for i, v in enumerate(lead.VIEWS)]
+    host = iter(lambda: Image.new("RGB", (lead.HOST_W, lead.HOST_H), "blue"), None)
+    made = list(lead.frames(timeline, job, tmp_path, host, 0.2))
+    assert len(made) == 6
+    for frame, view in ((made[0], "split"), (made[-1], "model")):
+        x, y, w, h = lead.VIEWS[view]["host"]
+        assert frame.getpixel((x + w // 2, y + h // 2)) == (0, 0, 255)
+    assert made[0].getpixel((540, 500)) == (255, 0, 0)
+
+
+def test_lead_rejects_unknown_view(tmp_path):
+    from aishowhost import lead
+
+    with pytest.raises(ValueError, match="view"):
+        lead.render({}, [{"view": "x", "end": 1}], "v", "h", "o", tmp_path)

@@ -10,6 +10,8 @@
 | 3 음성 | `python -m aishowhost.tts --script script.json --kind s30 --voice female --out work` | CPU |
 | 4 쇼호스트 | `python -m aishowhost.kaggle.run push --voice os06=work/voice.wav` 다음 `wait --out work/kaggle` | Kaggle GPU |
 | 5 합성 | `python -m aishowhost.compose --job job.json --timeline work/timeline.json --voice work/voice.wav --out out.mp4 [--avatar work/kaggle/os06.mp4]` | CPU |
+| 4-2 얼굴 보정 | `python -m aishowhost.enhance --video talk.mp4 --weights GFPGANv1.4.pth --out host.mp4` (GFPGAN 설치 환경) | CPU |
+| 5-2 모델이 설명하는 영상 | `python -m aishowhost.lead --job job.json --timeline timeline.json --voice voice.wav --host host.mp4 --out out.mp4` (타임라인 줄마다 `view`, `image` 지정) | CPU |
 
 준비: `pip install -r aishowhost/requirements.txt`, ffmpeg, 한글 글꼴(우분투 `apt install fonts-nanum`, 윈도우는 맑은 고딕).
 

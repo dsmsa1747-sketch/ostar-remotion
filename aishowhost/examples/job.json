@@ -1,0 +1,141 @@
+{
+ "product_no": "OS-06",
+ "product_name": "휴라이즈 캐리어형 폴딩 블루투스스피커",
+ "price": 29000,
+ "list_price": 39600,
+ "accent": "#1565C0",
+ "price_color": "#C62828",
+ "bg": "#E8F1FB",
+ "shots": {
+  "s30": [
+   {
+    "image": "img/open.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/record.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/closed.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/kit.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/window.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/colors.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   }
+  ],
+  "s60": [
+   {
+    "image": "img/open.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/record.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/closed.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/colors.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/window.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/kit.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/record.jpg",
+    "zoom": [
+     1.12,
+     1.0
+    ]
+   },
+   {
+    "image": "img/shelf.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "image": "img/kit.jpg",
+    "zoom": [
+     1.12,
+     1.0
+    ]
+   },
+   {
+    "image": "img/shelf.jpg",
+    "zoom": [
+     1.12,
+     1.0
+    ]
+   },
+   {
+    "image": "img/window.jpg",
+    "zoom": [
+     1.12,
+     1.0
+    ]
+   },
+   {
+    "image": "img/colors.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   }
+  ]
+ }
+}
